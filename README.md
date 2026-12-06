@@ -1,8 +1,6 @@
 # AnchorCheck
 
-A lightweight checker for seeing which answer claims have an anchor in the source policy.
-
-A tiny, dependency-free Python CLI that checks each sentence in an answer against a policy reference. It reports a verdict, the best-matching reference sentence, and lexical word coverage.
+A tiny, dependency-free Python CLI that checks each answer claim against a policy reference and shows its best-matching evidence sentence.
 
 ## Run it
 
